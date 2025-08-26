@@ -140,6 +140,7 @@ if exist %WRAPPER_JAR% (
         echo Downloading from: %WRAPPER_URL%
     )
 
+    @REM This is not downloading the file any longer on my windows 11...
     powershell -Command "&{"^
         "$webclient = new-object System.Net.WebClient;"^
         "if (-not ([string]::IsNullOrEmpty('%MVNW_USERNAME%') -and [string]::IsNullOrEmpty('%MVNW_PASSWORD%'))) {"^
